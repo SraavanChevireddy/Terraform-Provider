@@ -1,0 +1,15 @@
+# Terraform files
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+*.tfvars.json
+
+# Credentials and sensitive files
+.terraformrc
+credentials.json
+
+# OS files
+.DS_Store
+Thumbs.db
